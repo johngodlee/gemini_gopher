@@ -3,30 +3,58 @@
 ## Gemini
 
 => gemini://republic.circumlunar.space/users/johngodlee John L. Godlee
-=> gemini://republic.circumlunar.space/ Mare Serenitatis Circumlunar Corporate Republic
-=> gemini://rawtext.club/~sloum/spacewalk.gmi Spacewalk aggregator
-=> gemini://warmedal.se/~antenna/ Antenna aggregator
-=> gemini://medusae.space/ Medusae directory
-=> gemini://skyjake.fi/~Cosmos/index.gmi Cosmos super aggregator
-=> gemini://gemini.circumlunar.space/ Project Gemini 
-=> gemini://kwiecien.us/gemcast/ Kwiecien Gemcast
-=> gemini://konpeito.media/ Konpeito mixtape
-=> gemini://skyjake.fi/lagrange/ Lagrange Gemini and Gopher browser
+
+### People
+
+=> gemini://kwiecien.us Kwiecien 
+=> gemini://kwiecien.us/gemcast/ Kwiecien's Gemcast
 => gemini://gemini.circumlunar.space/users/hundredrabbits/ Hundred rabbits
-=> gemini://geminispace.info/ Geminispace search engine 
-=> gemini://smol.pub/feed SmolPub
-=> gemini://breadpunk.club/ Breadpunk
-=> gemini://astrobotany.mozz.us/ Astrobotany
-=> gemini://gemi.dev/cgi-bin/chilly.cgi Chilly weather
-=> gemini://gemi.dev/cgi-bin/wp.cgi Wikipedia
+=> gemini://gemini.ctrl-c.club:1965/~lettuce/ Lettuce
+=> gemini://gemi.dev/gemlog/ Acidus (gemi.dev)
+
+### Hubs
+
+=> gemini://republic.circumlunar.space/ Mare Serenitatis Circumlunar Corporate Republic
 => gemini://station.martinrue.com/ Station
 => gemini://midnight.pub/ Midnight Pub
+
+### Publications
+
+=> gemini://smol.pub/feed SmolPub
 => gemini://gemini.cyberbot.space/smolzine/ Smolzine
+
+### Aggregators
+
+=> gemini://warmedal.se/~antenna/ Antenna aggregator
+=> gemini://gemini.circumlunar.space/capcom/ CAPCOM aggregator
+=> gemini://skyjake.fi/~Cosmos/index.gmi Cosmos super aggregator
 => gemini://discogem.gmi.bacardi55.io DiscoGem
-=> gemini://geddit.glv.one Geddit
-=> gemini://gemini.ctrl-c.club:1965/~lettuce/ Lettuce
+
+### Services
+
+=> gemini://kennedy.gemi.dev/ Kennedy search engine
+=> gemini://fumble-around.mediocregopher.com/ Fumble Around search engine
+=> gemini://astrobotany.mozz.us/ Astrobotany
+=> gemini://gemi.dev/cgi-bin/chilly.cgi Chilly weather
+=> gemini://gemi.dev/cgi-bin/moon.py Moon phases
 => gemini://gemi.dev:1965/cgi-bin/wp.cgi/ Gemipedia
 => gemini://gemi.dev:1965/cgi-bin/waffle.cgi/ NewsWaffle
+=> gemini://gemi.dev/awesome.gmi Awesome Gemini List
+=> gemini://gemini.thegonz.net/gemxw/ The Guardian crossword
+
+### Software
+
+=> gemini://geminiprotocol.net/ Project Gemini 
+=> gemini://skyjake.fi/lagrange/ Lagrange Gemini and Gopher browser
+
+### Dead
+
+=> gemini://rawtext.club/~sloum/spacewalk.gmi Spacewalk aggregator
+=> gemini://medusae.space/ Medusae directory
+=> gemini://konpeito.media/ Baud Baby's Konpeito mixtape 
+=> gemini://geminispace.info/ Geminispace search engine 
+=> gemini://breadpunk.club/ Breadpunk
+=> gemini://geddit.glv.one Geddit
 
 ## Gopher 
 
@@ -42,4 +70,5 @@
 => gopher://cosmic.voyage/1/ Cosmic Voyage
 => gopher://gopher.floodgap.com/1/v2 Veronica search engine 
 => gopher://embryonic.church/ Embryonic Church
+=> gopher://baud.baby Baud Baby
 
