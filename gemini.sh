@@ -40,10 +40,10 @@ for i in ${files[@]}; do
 		md2gemini -p -l paragraph -f $i | sed "s///g" > "$outfile"
 
 		# Sanitize image links 
-		sed -i 's|{{<\simg\slink="\([^"]*\)".*alt="\([^"]*\)".*|=> https://johngodlee.xyz/\1 \2|g' "$outfile" 
+		sed -i 's|{{<\simg\slink="\([^"]*\)".*alt="\([^"]*\)".*|=> https://johngodlee.xyz\1 \2|g' "$outfile"
 
-		# Sanitize file links
-		sed -i 's|^=>\s/files|=> https://johngodlee.xyz/files|g' "$outfile"
+		# Sanitize internal links (including file links)
+		sed -i 's|^=>\s/|=> https://johngodlee.xyz/|g' "$outfile"
 
 		# Sanitize code
 		sed -i 's/^```\([^]].*\)/``` \1/g' "$outfile"

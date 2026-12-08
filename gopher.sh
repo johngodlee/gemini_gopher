@@ -45,6 +45,9 @@ for i in ${files[@]}; do
     	# Sanitize file links 
 		sed -i 's|:\s/files\(.*\)|(https://johngodlee.xyz/files\1)|g' gopher/posts/${name}_wrap.txt
 
+		# Sanitize internal links
+		sed -i 's|^\(\s*\[[^]]*\]:\s\)/|\1https://johngodlee.xyz/|g' gopher/posts/${name}_wrap.txt
+
 		# Insert title in post
 		title=$(awk 'NR==3' $i | sed 's/"//g' | sed 's/title:\s*//g')
 		date=$(awk 'NR==4' $i | sed 's/date:\s*//g')
